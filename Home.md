@@ -1,3 +1,3 @@
-Welcome to the GROUP14Final wiki!
-***
+# Welcome to the GROUP14Final wiki!
+
 [[Build Doc]]
