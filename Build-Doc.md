@@ -9,7 +9,7 @@
 |dc2|LAN: 10.0.5.11|
 |mgmt1|LAN: 10.0.5.5|
 ***
-Configuations
+Configurations
 * [[FW1_Configuration]]
 * [[W1&W2_Configuration]]
 * [[DC1 ADDS]]
