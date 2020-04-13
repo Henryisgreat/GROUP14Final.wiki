@@ -10,7 +10,7 @@
 |mgmt1|LAN: 10.0.5.5|
 ***
 Configuations
-[[FW1_Configuration]]
-[[W1&W2_Configuration]]
-[[DC1 ADDS]]
-[[DC2 ADDS Redundancy]]
+* [[FW1_Configuration]]
+* [[W1&W2_Configuration]]
+* [[DC1 ADDS]]
+* [[DC2 ADDS Redundancy]]
