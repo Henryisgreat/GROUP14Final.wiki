@@ -7,4 +7,10 @@
 |w2|LAN: 10.0.5.101|
 |dc1|LAN: 10.0.5.10|
 |dc2|LAN: 10.0.5.11|
-|mgmt1|LAN: 10.0.5.5   |
+|mgmt1|LAN: 10.0.5.5|
+***
+Configuations
+[[FW1_Configuration]]
+[[W1&W2_Configuration]]
+[[DC1 ADDS]]
+[[DC2 ADDS Redundancy]]
