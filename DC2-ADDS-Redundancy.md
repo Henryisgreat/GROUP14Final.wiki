@@ -12,10 +12,10 @@
 # From MGMT
 ### Make DC2 redundant ADDS
 * From Server Manager
-* * click flag in top right
-* * Promote this server to a DC
-* * Add a DC to an existing domain
-* * Domain `group14.local`
-* * Replicate from `DC1-Group14`
-* * Install
+1. click flag in top right
+2. Promote this server to a DC
+3. Add a DC to an existing domain
+4. Domain `group14.local`
+5. Replicate from `DC1-Group14`
+6. Install
 
