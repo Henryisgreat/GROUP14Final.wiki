@@ -1,0 +1,9 @@
+# Domainn Control 1
+### Set up DC1 Network `sconfig`
+* Computer Name: DC1-group14
+* IP: 10.0.5.10
+* Netmask: 255.255.255.0
+* Gateway: 10.0.5.2
+* Preferred DNS: 10.0.5.10
+***
+### 
