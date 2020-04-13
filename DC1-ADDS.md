@@ -13,3 +13,4 @@
 * _Install-WindowsFeature AD-Domain-Services -IncludeManagementtools_
 * _Install-ADDSForest -DomainName group14.local_
 * test: _whoami_ (group14\adiminstrator)
+* Run [Script for dns](https://raw.githubusercontent.com/Henryisgreat/GROUP14Final/master/DNSPTRscript.ps1)
