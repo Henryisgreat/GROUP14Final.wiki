@@ -11,7 +11,7 @@
 * `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 # From MGMT
 ### Make DC2 redundant ADDS
-* From Server Manager
+From Server Manager
 1. click flag in top right
 2. Promote this server to a DC
 3. Add a DC to an existing domain
