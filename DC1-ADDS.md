@@ -6,4 +6,10 @@
 * Gateway: 10.0.5.2
 * Preferred DNS: 10.0.5.10
 ***
-### 
+### Active Directory
+* cd.. out of all directories
+* _cd \Windows\System32\en-US_
+* _powershell_
+* _Install-WindowsFeature AD-Domain-Services -IncludeManagementtools_
+* _Install-ADDSForest -DomainName group14.local_
+* test: _whoami_ (group14\adiminstrator)
