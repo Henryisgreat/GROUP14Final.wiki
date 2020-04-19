@@ -27,3 +27,9 @@ firewall-cmd --list-all
 ```
 ***
 ### DHCP On W1 & W2
+* change the IPv$ network to Obtain an IP address and DNS server automatically
+* check to make sure DHCP connection worked
+    * cmd
+    * ipconfig/all
+    * should have the preferred IP and the IP of the DHCP vm
+    * can also check logs on dhcp1
