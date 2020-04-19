@@ -10,6 +10,7 @@
 |mgmt1|LAN: 10.0.5.5|
 |dhcp1|LAN: 10.0.5.12|
 |dhcp2|LAN: 10.0.5.13|
+|util|LAN: 10.0.5.15|
 |mgmt2|LAN: 10.0.5.16|
 ***
 ### Configurations M1
