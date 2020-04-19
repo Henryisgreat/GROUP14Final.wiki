@@ -1,4 +1,4 @@
-# Milestone 1
+# Milestone 1 / 2
 
 |Machine|IP Addresses|
 |---|---|
