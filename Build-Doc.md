@@ -11,11 +11,11 @@
 |dhcp1|LAN: 10.0.5.12|
 |dhcp2|LAN: 10.0.5.13|
 ***
-Configurations M1
+### Configurations M1
 * [[FW1_Configuration]]
 * [[W1&W2_Configuration]]
 * [[DC1 ADDS]]
 * [[DC2 ADDS Redundancy]]
 * [[MGMT1_Configuration]]
-M2
+### M2
 * [[DHCP1_Configuration]]
