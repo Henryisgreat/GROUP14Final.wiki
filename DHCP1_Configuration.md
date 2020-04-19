@@ -1,7 +1,7 @@
 # Overview
 DHCP1 uses a Centos 7 linux vm in order to set up a dhcp server. 
 ***
-### Script for Network Setup
+### Script for Network Setup DHCP1
 ```
 #!/bin/bash 
 yum install dhcp
