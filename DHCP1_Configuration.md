@@ -25,3 +25,5 @@ firewall-cmd --reload
 
 firewall-cmd --list-all 
 ```
+***
+### DHCP On W1 & W2
