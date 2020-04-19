@@ -2,7 +2,8 @@
 DHCP1 uses a Centos 7 linux vm in order to set up a dhcp server. 
 ***
 ### Script for Network Setup
-`#!/bin/bash 
+`
+#!/bin/bash 
 yum install dhcp
 vi /etc/dhcp/dhcpd.conf
 subnet 10.0.5.0 netmask 255.255.255.0 {
@@ -22,4 +23,5 @@ firewall-cmd --add-service=dhcp --permanent
 
 firewall-cmd --reload
 
-firewall-cmd --list-all `
+firewall-cmd --list-all 
+`
