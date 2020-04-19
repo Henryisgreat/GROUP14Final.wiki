@@ -11,7 +11,7 @@ subnet 10.0.5.0 netmask 255.255.255.0 {
      option subnet-mask 255.255.255.0
      option domain-name "GROUP14.local"
      option domain-name-servers 10.0.5.5
-     range 10.0.5.100 10.0.5.150
+     range 10.0.5.100 10.0.5.125
 }
 systemctl start dhcpd
 
