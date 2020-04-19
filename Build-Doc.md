@@ -18,4 +18,4 @@
 * [[DC2 ADDS Redundancy]]
 * [[MGMT1_Configuration]]
 ### M2
-* [[DHCP1_Configuration]]
+* [[DHCP1 & DHCP2 Configuration]]
