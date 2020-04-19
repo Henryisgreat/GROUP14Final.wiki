@@ -1,7 +1,15 @@
 # Overview
-DHCP1 uses a Centos 7 linux vm in order to set up a dhcp server. 
+DHCP1 uses a Centos 7 linux vm in order to set up two dhcp server. 
 ***
-### Script for Network Setup DHCP1
+### Network
+* use _nmtui_
+* dhcp1 IP: 10.0.5.12/24
+* dhcp2 IP: 10.0.5.13/24
+* dhcp1 Hostname: dhcp1-group14
+* dhcp2 Hostname: dhcp2-group14
+* systemctl restart network (once complete with nmtui)
+***
+### Script for DHCP1
 ```
 #!/bin/bash 
 yum install dhcp
