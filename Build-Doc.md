@@ -3,13 +3,14 @@
 |Machine|IP Addresses|
 |---|---|
 |fw01|WAN: 10.0.17.14 LAN: 10.0.5.2|
-|w1|DHCP/LAN: 10.0.5.100|
-|w2|DHCP/LAN: 10.0.5.101|
+|w1|DHCP: 10.0.5.100 or 10.0.5.125|
+|w2|DHCP: 10.0.5.101 or 10.0.5.126|
 |dc1|LAN: 10.0.5.10|
 |dc2|LAN: 10.0.5.11|
 |mgmt1|LAN: 10.0.5.5|
 |dhcp1|LAN: 10.0.5.12|
 |dhcp2|LAN: 10.0.5.13|
+|mgmt2|LAN: 10.0.5.16|
 ***
 ### Configurations M1
 * [[FW1_Configuration]]
