@@ -23,11 +23,33 @@ network:
 * sudo vi /etc/cloud/cloud.cfg
 * _perserve_hostname true_
 * hostnamtctl
+* create group14 user and deployer
 ***
 ### Ansible
-* sudo apt-add-repository ppa:ansible/ansible
-* sudo apt-get update
-* sudo apt-get install sshpass ansible -y
-* sudo apt-get install python-pip python-setuptools -y
-* sudo pip install wheel pywinrm pywinrm[kerberos]
-* ansible --version
+* use group14 user
+* _sudo apt-add-repository ppa:ansible/ansible_
+* _sudo apt-get update_
+* _sudo apt-get install sshpass ansible -y_
+* _sudo apt-get install python-pip python-setuptools -y_
+* _sudo pip install wheel pywinrm pywinrm[kerberos]_
+* _ansible --version_
+* _vi /etc/sudoers.d/sys265_
+```
+deployer       ALL=(ALL)       NOPASSWD: ALL
+```
+* switch to deployer
+* ssh-keygen -t rsa
+* ssh-copy-id deployer@dhcp1-group14
+* ssh-copy-id deployer@dhcp2-group14
+* ssh-copy-id deployer@util-group14
+* eval $(ssh-agent)
+* ssh-add -t 14400
+* mkdir -p ansible/roles
+* cd ansible/
+* vi inventory.txt
+```
+dhcp1-group14
+dhcp2-group14
+util-group14
+```
+* ansible all -m ping -i inventory.txt
