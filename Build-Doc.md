@@ -19,7 +19,7 @@
 * [[DC1 ADDS]]
 * [[DC2 ADDS Redundancy]]
 * [[MGMT1_Configuration]]
-### Milestone 2
+### Milestone 2 
 * [[DHCP1 & DHCP2 Configuration]]
 * [[UTIL Domain Connection]]
 * [[MGMT1 Configuration]]
