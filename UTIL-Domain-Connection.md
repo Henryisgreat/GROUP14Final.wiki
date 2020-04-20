@@ -6,7 +6,7 @@
 * systemctl restart network
 ***
 ### Connect to Domain
-* commands:
+* commands below
 ```
 sudo yum install oddjob realmd samba samba-common oddjob-mkhomedir sssd adcli
 
