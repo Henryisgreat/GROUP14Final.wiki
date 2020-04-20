@@ -22,3 +22,4 @@
 ### Milestone 2
 * [[DHCP1 & DHCP2 Configuration]]
 * [[UTIL Domain Connection]]
+* [[MGMT1 Configuration]]
