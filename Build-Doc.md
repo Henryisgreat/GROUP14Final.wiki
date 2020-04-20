@@ -13,12 +13,12 @@
 |util|LAN: 10.0.5.15|
 |mgmt2|LAN: 10.0.5.16|
 ***
-### Configurations M1
+### Milestone 1
 * [[FW1_Configuration]]
 * [[W1&W2_Configuration]]
 * [[DC1 ADDS]]
 * [[DC2 ADDS Redundancy]]
 * [[MGMT1_Configuration]]
-### M2
+### Milestone 2
 * [[DHCP1 & DHCP2 Configuration]]
 * [[UTIL Domain Connection]]
