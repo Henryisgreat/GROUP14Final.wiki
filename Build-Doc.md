@@ -23,3 +23,5 @@
 * [[DHCP1 & DHCP2 Configuration]]
 * [[UTIL Domain Connection]]
 * [[MGMT2 Configuration]]
+### Milestone 3
+* [[Docker configuration]]
