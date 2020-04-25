@@ -35,5 +35,7 @@ Install Drupal with PostgreSQL using Docker compose.
 * `mkdir ~/drupal/`
 * `cd ~/my_drupal/`
 * `sudo nano docker-compose.yml`
+* [docker-compose.yml](https://raw.githubusercontent.com/Henryisgreat/GROUP14Final/master/docker-compose.yml)
+* Run the docker container
 * `docker-compose up -d`
 
