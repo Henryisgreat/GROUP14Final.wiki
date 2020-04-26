@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 |Amber &  Wyatt<br/> 1. Redundant AD infrastructure|||||
 |Amber<br/> 2. DHCP|||||
-|3. Anisble Interractive|||||
+|Amber & Henry<br/> 3. Anisble Interractive|||||
 |4. Util and Ansible Deploy|||||
 |5. AD Infrastructure|||||
 |6. Group Sudo|||||
