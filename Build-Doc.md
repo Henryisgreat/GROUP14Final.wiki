@@ -25,3 +25,4 @@
 * [[MGMT2 Configuration]]
 ### Milestone 3
 * [[Docker configuration]]
+* [[DFS1 and DFS2 configuration]]
