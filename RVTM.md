@@ -4,7 +4,7 @@
 |Amber & Wyatt<br/><br/> 1. Redundant AD infrastructure|||||
 |Amber<br/><br/> 2. DHCP|||||
 |Amber & Henry<br/><br/> 3. Anisble Interractive|||||
-|Amber 4. Util and Ansible Deploy|||||
+|Amber<br/><br/> 4. Util and Ansible Deploy|||||
 |5. AD Infrastructure|||||
 |6. Group Sudo|||||
 |7. Docker Wiki|||||
