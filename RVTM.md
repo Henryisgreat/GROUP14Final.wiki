@@ -1,8 +1,8 @@
 # Requirements Verification Traceability Matrix (RVTM)
 |Requirement/POC|Test|Expected Results|Actual Results|Pass/Fail|
 |---|---|---|---|---|
-|Amber &  Wyatt<br/>  1. Redundant AD infrastructure|||||
-|2. DHCP|||||
+|Amber &  Wyatt<br/> 1. Redundant AD infrastructure|||||
+|Amber<br/> 2. DHCP|||||
 |3. Anisble Interractive|||||
 |4. Util and Ansible Deploy|||||
 |5. AD Infrastructure|||||
