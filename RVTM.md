@@ -12,6 +12,6 @@
 |Henry<br/><br/>9. GPO Wallpaper|update wallpaper policy on mgmt1 and have it apply to each machine|update wallpaper policy and reboot wk2|expected|pass|
 |Henry<br/><br/>10. GPO, Profiles and DFS Share|||||
 |11. APT|||||
-|12. Yum|||||
-|13. Linux Local User|||||
+|Amber<br/><br/>12. Yum|After playing ansible playbook on Util, check for tmux download with tmux -V|Successfully shows version downloaded|Shows tmux 1.8|Pass|
+|Amber<br/><br/>13. Linux Local User|After playing ansible playbook, use the command sudo grep Amber /etc/passwd to check user location|the log of user|Amber:x:1003:1003::/home/Amber:/bin/bash|Pass|
 |14. Windows Domain User|||||
