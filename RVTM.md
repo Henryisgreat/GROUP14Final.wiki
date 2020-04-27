@@ -10,7 +10,7 @@
 |Wyatt<br/><br/>7. Docker Wiki|Open Drupal from MGMT01|MGMT01 shows drupal SYS265 page|Expected|Pass|
 |Henry<br/><br/>8. GPO RDP|Attempt a remote desktop session from wk1 to wk2|The session works via hostname|expected|pass|
 |Henry<br/><br/>9. GPO Wallpaper|update wallpaper policy on mgmt1 and have it apply to each machine|update wallpaper policy and reboot wk2|expected|pass|
-|Henry<br/><br/>10. GPO, Profiles and DFS Share|||||
+|Henry<br/><br/>10. GPO, Profiles and DFS Share|Get access to shared servers via command line|run [echo "testfile" > \\dfs2-group14\test\test.txt]|expected|pass|
 |11. APT|||||
 |Amber<br/><br/>12. Yum|After playing ansible playbook on Util, check for tmux download with tmux -V|Successfully shows version downloaded|Expected|Pass|
 |Amber<br/><br/>13. Linux Local User|After playing ansible playbook, use the command sudo grep Amber /etc/passwd to check user location|the log of user|Expected|Pass|
