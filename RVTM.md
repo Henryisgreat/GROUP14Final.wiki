@@ -8,8 +8,8 @@
 |5. AD Infrastructure|||||
 |Henry <br/><br/>6. Group Sudo|Add new user to linux-admins group without giving wheel privileges and attempt systemctl restart network|systemctl restart network goes through with no errors|expected|pass|
 |Wyatt<br/><br/>7. Docker Wiki|Open Drupal from MGMT01|MGMT01 shows drupal SYS265 page|Expected|Pass|
-|Henry<br/><br/>8. GPO RDP|||||
-|Henry<br/><br/>9. GPO Wallpaper|||||
+|Henry<br/><br/>8. GPO RDP|Attempt a remote desktop session from wk1 to wk2|The session works via hostname|expected|pass|
+|Henry<br/><br/>9. GPO Wallpaper|update wallpaper policy on mgmt1 and have it apply to each machine|update wallpaper policy and reboot wk2|expected|pass|
 |Henry<br/><br/>10. GPO, Profiles and DFS Share|||||
 |11. APT|||||
 |12. Yum|||||
