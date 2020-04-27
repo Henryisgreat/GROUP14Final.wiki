@@ -6,7 +6,7 @@
 |Amber & Henry<br/><br/> 3. Anisble Interractive|||||
 |Amber<br/><br/> 4. Util and Ansible Deploy|||||
 |5. AD Infrastructure|||||
-|6. Group Sudo|||||
+|Henry <br/><br/>6. Group Sudo|Add new user to linux-admins group without giving wheel privileges and attempt systemctl restart network|systemctl restart network goes through with no errors|expected|pass|
 |Wyatt<br/><br/>7. Docker Wiki|Open Drupal from MGMT01|MGMT01 shows drupal SYS265 page|Expected|Pass|
 |Henry<br/><br/>8. GPO RDP|||||
 |Henry<br/><br/>9. GPO Wallpaper|||||
