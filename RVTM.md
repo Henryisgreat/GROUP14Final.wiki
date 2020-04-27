@@ -7,7 +7,7 @@
 |Amber<br/><br/> 4. Util and Ansible Deploy|||||
 |5. AD Infrastructure|||||
 |6. Group Sudo|||||
-|Wyatt<br/><br/>7. Docker Wiki|||||
+|Wyatt<br/><br/>7. Docker Wiki|Open Drupal from MGMT01|MGMT01 shows drupal SYS265 page|Expected|Pass|
 |Henry<br/><br/>8. GPO RDP|||||
 |Henry<br/><br/>9. GPO Wallpaper|||||
 |Henry<br/><br/>10. GPO, Profiles and DFS Share|||||
