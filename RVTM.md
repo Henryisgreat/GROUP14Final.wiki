@@ -5,7 +5,7 @@
 |Amber<br/><br/> 2. DHCP|Turn off DHCP1 and ipconfig/release and /renew from WKS1|WKS1 works renews new ip from DHCP1|Expected|Pass|
 |Amber & Henry<br/><br/> 3. Anisble Interractive|||||
 |Amber<br/><br/> 4. Util and Ansible Deploy|||||
-|5. AD Infrastructure|||||
+|5. AD Infrastructure|wk1 can successfully ping other machines on the domain|[The Test Script](https://raw.githubusercontent.com/Henryisgreat/GROUP14Final/master/domaintest.ps1) can run successfully without error|expected|pass|
 |Henry <br/><br/>6. Group Sudo|Add new user to linux-admins group without giving wheel privileges and attempt systemctl restart network|systemctl restart network goes through with no errors|expected|pass|
 |Wyatt<br/><br/>7. Docker Wiki|Open Drupal from MGMT01|MGMT01 shows drupal SYS265 page|Expected|Pass|
 |Henry<br/><br/>8. GPO RDP|Attempt a remote desktop session from wk1 to wk2|The session works via hostname|expected|pass|
