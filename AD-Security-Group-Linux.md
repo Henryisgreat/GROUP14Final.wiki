@@ -6,7 +6,7 @@ Create a Linux security group in which members have sudo privileges.
 
 `groupadd -g 123 linux-admins
 
-usermod -G linux-admins -a _user_`
+usermod -G linux-admins -a user`
 
 * Add the group to the sudoers file with 
 `echo "%GROUP14.local\\linux-admins ALL=(ALL)ALL"`
