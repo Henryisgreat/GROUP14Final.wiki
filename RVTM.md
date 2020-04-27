@@ -2,7 +2,7 @@
 |Requirement/POC|Test|Expected Results|Actual Results|Pass/Fail|
 |---|---|---|---|---|
 |Amber & Wyatt<br/><br/> 1. Redundant AD infrastructure|Turn off DC1, "ipconfig /flushdns" on mgtm1, retry DNS. Login to both workstations|Workstations both login/join domain successfully|Expected|Pass|
-|Amber<br/><br/> 2. DHCP|Turn off DHCP1 and ipconfig/release and /renew from Wks1||||
+|Amber<br/><br/> 2. DHCP|Turn off DHCP1 and ipconfig/release and /renew from WKS1|WKS1 works renews new ip from DHCP1|Expected|Pass|
 |Amber & Henry<br/><br/> 3. Anisble Interractive|||||
 |Amber<br/><br/> 4. Util and Ansible Deploy|||||
 |5. AD Infrastructure|||||
