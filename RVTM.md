@@ -7,10 +7,10 @@
 |Amber<br/><br/> 4. Util and Ansible Deploy|||||
 |5. AD Infrastructure|||||
 |6. Group Sudo|||||
-|7. Docker Wiki|||||
-|8. GPO RDP|||||
-|9. GPO Wallpaper|||||
-|10. GPO, Profiles and DFS Share|||||
+|Wyatt<br/><br/>7. Docker Wiki|||||
+|Henry<br/><br/>8. GPO RDP|||||
+|Henry<br/><br/>9. GPO Wallpaper|||||
+|Henry<br/><br/>10. GPO, Profiles and DFS Share|||||
 |11. APT|||||
 |12. Yum|||||
 |13. Linux Local User|||||
