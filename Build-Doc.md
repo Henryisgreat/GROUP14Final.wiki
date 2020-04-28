@@ -13,7 +13,7 @@
 |util|LAN: 10.0.5.15|
 |mgmt2|LAN: 10.0.5.16|
 ***
-### Milestone 1 [(VIDEO)](https://drive.google.com/drive/u/0/folders/1utrg7d9-YYd95N68tLGmm727eVl9jAfs)
+### Milestone 1 [(VIDEO)](https://drive.google.com/file/d/19oIRmNjzdBofbYY4ngkcI0K-P55cH540/view)
 * [[FW1_Configuration]]
 * [[W1&W2_Configuration]]
 * [[DC1 ADDS]]
